@@ -1,0 +1,13 @@
+sid	slurmid	Cores per node	CPU Utilized	CPU Efficiency	Job Wall-clock time	Memory Utilized
+v1_30x_10000_A	9745441	24	02:53:24	81.33% of 03:33:12 core-walltime	00:08:53	3.79 GB
+v1_20x_10000_C	9745442	24	01:47:26	62.61% of 02:51:36 core-walltime	00:07:09	3.06 GB
+v1_20x_10000_B	9745443	24	01:41:05	58.91% of 02:51:36 core-walltime	00:07:09	3.38 GB
+v1_20x_10000_A	9745444	24	01:54:32	63.21% of 03:01:12 core-walltime	00:07:33	3.04 GB
+v1_60x_10000_C	9745445	24	05:15:33	82.60% of 06:22:00 core-walltime	00:15:55	8.96 GB
+v1_60x_10000_B	9745446	24	05:00:46	61.99% of 08:05:12 core-walltime	00:20:13	8.00 GB
+v1_60x_10000_A	9745447	24	05:11:18	62.01% of 08:22:00 core-walltime	00:20:55	8.17 GB
+v1_45x_10000_C	9745448	24	04:13:49	60.61% of 06:58:48 core-walltime	00:17:27	5.66 GB
+v1_45x_10000_B	9745449	24	04:28:18	67.55% of 06:37:12 core-walltime	00:16:33	4.78 GB
+v1_45x_10000_A	9745450	24	03:47:22	89.09% of 04:15:12 core-walltime	00:10:38	6.27 GB
+v1_30x_10000_C	9745451	24	03:03:17	83.61% of 03:39:12 core-walltime	00:09:08	3.80 GB
+v1_30x_10000_B	9745452	24	03:04:20	84.25% of 03:38:48 core-walltime	00:09:07	3.79 GB
